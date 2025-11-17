@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seals: Masters of the Ocean</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles to ensure the Inter font is used and smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "Inter", sans-serif;
+            background-color: #f8fafc; /* Light gray background */
+        }
+        .hero-bg {
+            background-image: url('https://placehold.co/1920x800/29425A/FFFFFF?text=Majestic+Seal');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'ocean-blue': '#1D4ED8',
+                        'ice-gray': '#E0E7FF',
+                        'deep-sea': '#1e3a8a',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-gray-800">
+
+    <!-- Navigation Bar -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-ocean-blue">Pinnipeds</a>
+            <div class="space-x-4 hidden md:block">
+                <a href="#species" class="text-gray-600 hover:text-deep-sea transition duration-300">Species</a>
+                <a href="#habitat" class="text-gray-600 hover:text-deep-sea transition duration-300">Habitat</a>
+                <a href="#conservation" class="text-gray-600 hover:text-deep-sea transition duration-300">Conservation</a>
+            </div>
+            <button class="md:hidden text-gray-600 hover:text-deep-sea focus:outline-none">
+                <!-- Simple Menu Icon (Hamburger) -->
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg h-[60vh] md:h-[70vh] flex items-center justify-center text-white p-4">
+        <div class="text-center bg-black bg-opacity-40 p-8 md:p-12 rounded-xl shadow-2xl backdrop-blur-sm">
+            <h1 class="text-4xl sm:text-6xl font-extrabold mb-4 leading-tight">
+                Seals: The Ocean's Playful Guardians
+            </h1>
+            <p class="text-lg sm:text-xl font-light mb-8 max-w-2xl mx-auto">
+                Discover the diverse, fascinating world of pinnipeds—from the icy poles to temperate coasts.
+            </p>
+            <a href="#species" class="inline-block bg-ocean-blue hover:bg-deep-sea text-white font-semibold py-3 px-8 rounded-full transition duration-300 shadow-lg transform hover:scale-105">
+                Explore Species
+            </a>
+        </div>
+    </section>
+
+    <!-- Introduction/Facts Section -->
+    <section class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Fact 1 -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-ocean-blue">
+                <h3 class="text-xl font-bold mb-3 text-deep-sea">Deep Divers</h3>
+                <p class="text-gray-600">
+                    Seals are incredible divers, with some species like the Weddell seal capable of holding their breath for over 80 minutes and diving to depths of 600 meters.
+                </p>
+            </div>
+            <!-- Fact 2 -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-ocean-blue">
+                <h3 class="text-xl font-bold mb-3 text-deep-sea">The Blubber Layer</h3>
+                <p class="text-gray-600">
+                    Their thick layer of blubber provides essential insulation, allowing them to thrive in freezing polar waters, and also stores energy reserves.
+                </p>
+            </div>
+            <!-- Fact 3 -->
+            <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border-t-4 border-ocean-blue">
+                <h3 class="text-xl font-bold mb-3 text-deep-sea">Vibrissae (Whiskers)</h3>
+                <p class="text-gray-600">
+                    Seals use their highly sensitive whiskers to detect vibrations caused by fish movements, effectively hunting even in murky or dark waters.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Species Section -->
+    <section id="species" class="bg-ice-gray py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-center text-deep-sea mb-12">Key Species of Pinnipeds</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Species Card 1: Harp Seal -->
+                <div class="bg-white rounded-xl shadow-2xl overflow-hidden hover:shadow-3xl transition duration-500 transform hover:-translate-y-1">
+                    <img src="https://placehold.co/600x400/81C7D4/FFFFFF?text=Harp+Seal" alt="Harp Seal on Ice" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Harp Seal</h3>
+                        <p class="text-ocean-blue font-semibold mb-3">PAGOPHILUS GROENLANDICUS</p>
+                        <p class="text-gray-600">
+                            Known for their stark black markings on pale grey or yellowish-white coats, Harp seals are highly migratory and breed on the ice floes of the North Atlantic.
+                        </p>
+                        <ul class="mt-4 space-y-2 text-sm text-gray-700">
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span> Status: Least Concern
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span> Location: Arctic and North Atlantic
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Species Card 2: Elephant Seal -->
+                <div class="bg-white rounded-xl shadow-2xl overflow-hidden hover:shadow-3xl transition duration-500 transform hover:-translate-y-1">
+                    <img src="https://placehold.co/600x400/A0522D/FFFFFF?text=Elephant+Seal" alt="Elephant Seal in Sand" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Elephant Seal</h3>
+                        <p class="text-ocean-blue font-semibold mb-3">MIROUNGA LEONINA</p>
+                        <p class="text-gray-600">
+                            The largest of all seals, recognized by the large proboscis of the male. They undertake the longest migrations of any mammal in terms of distance.
+                        </p>
+                        <ul class="mt-4 space-y-2 text-sm text-gray-700">
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span> Status: Least Concern
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-green-500 mr-2">✓</span> Location: Sub-Antarctic and Temperate Coasts
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Species Card 3: Monk Seal -->
+                <div class="bg-white rounded-xl shadow-2xl overflow-hidden hover:shadow-3xl transition duration-500 transform hover:-translate-y-1">
+                    <img src="https://placehold.co/600x400/8B4513/FFFFFF?text=Monk+Seal" alt="Monk Seal Resting" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-2">Monk Seal</h3>
+                        <p class="text-ocean-blue font-semibold mb-3">NEOMONACHUS SCHAUINSLANDI</p>
+                        <p class="text-gray-600">
+                            One of the most endangered species of seals. They inhabit warm, subtropical waters and are often threatened by habitat loss and entanglement.
+                        </p>
+                        <ul class="mt-4 space-y-2 text-sm text-gray-700">
+                            <li class="flex items-center">
+                                <span class="text-red-500 mr-2">✖</span> Status: Critically Endangered
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-red-500 mr-2">✖</span> Location: Hawaii, Mediterranean Sea
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habitat Section -->
+    <section id="habitat" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row gap-12 items-center">
+            <div class="lg:w-1/2">
+                <img src="https://placehold.co/800x600/3498DB/FFFFFF?text=Seals+in+Water" alt="A seal swimming in blue water" class="rounded-2xl shadow-xl w-full">
+            </div>
+            <div class="lg:w-1/2">
+                <span class="text-sm font-semibold uppercase text-ocean-blue mb-2 block">The Life Aquatic</span>
+                <h2 class="text-4xl font-bold text-deep-sea mb-6">A World of Water and Ice</h2>
+                <p class="text-gray-600 mb-4">
+                    Seals are amphibious, spending significant time both on land (or ice) and in the water. They come ashore to rest, give birth, and molt, but their lives are centered around hunting in the vast ocean.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <span class="text-2xl text-ocean-blue mr-3 leading-none">🧊</span>
+                        <div>
+                            <p class="font-semibold text-gray-900">Polar Environments</p>
+                            <p class="text-sm text-gray-600">Species like the Ringed and Weddell seals rely heavily on sea ice for breeding and resting platforms.</p>
+                        </div>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-2xl text-ocean-blue mr-3 leading-none">🌴</span>
+                        <div>
+                            <p class="font-semibold text-gray-900">Temperate and Tropical Shores</p>
+                            <p class="text-sm text-gray-600">Coastal habitats, beaches, and rocky outcrops are key haul-out areas for species like the California Sea Lion and Monk Seal.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conservation Section -->
+    <section id="conservation" class="bg-ocean-blue text-white py-16 md:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-6">Protecting Pinnipeds</h2>
+            <p class="text-lg font-light max-w-3xl mx-auto mb-10">
+                Seals face growing threats from climate change, entanglement in fishing gear, and pollution. Conservation efforts are vital to secure their future.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 bg-deep-sea rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-3">Climate Change</h3>
+                    <p class="text-ice-gray text-sm">Melting sea ice drastically reduces the breeding and pupping grounds for many Arctic and Antarctic species.</p>
+                </div>
+                <div class="p-6 bg-deep-sea rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-3">Fishing Bycatch</h3>
+                    <p class="text-ice-gray text-sm">Accidental capture in nets and fishing lines leads to injury and death, especially for coastal seal populations.</p>
+                </div>
+                <div class="p-6 bg-deep-sea rounded-xl shadow-lg">
+                    <h3 class="text-xl font-bold mb-3">Ocean Pollution</h3>
+                    <p class="text-ice-gray text-sm">Chemical runoff and plastic ingestion pose chronic health risks, weakening populations globally.</p>
+                </div>
+            </div>
+            <a href="#" class="mt-12 inline-block bg-white text-ocean-blue hover:bg-gray-200 font-semibold py-3 px-8 rounded-full transition duration-300 shadow-xl transform hover:scale-105">
+                Learn How To Help
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm text-gray-400 mb-4">&copy; 2025 Pinniped Preservation Initiative. All rights reserved.</p>
+            <div class="space-x-4 text-sm">
+                <a href="#" class="hover:text-ocean-blue transition duration-300">Privacy Policy</a>
+                <a href="#" class="hover:text-ocean-blue transition duration-300">Terms of Use</a>
+                <a href="#" class="hover:text-ocean-blue transition duration-300">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
